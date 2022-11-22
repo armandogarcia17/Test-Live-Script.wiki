@@ -1,4 +1,5 @@
 # Fuel Economy Analysis
+![image_0_png](https://user-images.githubusercontent.com/118844744/203406253-1e2e93b8-9372-4373-b47c-fc1ce9efbdfa.jpg)
 
 This is an example of data analysis on historical fuel economy data. We have data from various cars built from year 2000 up to 2012. In this report, we will automate importing data from spreadsheets, creating customized plots, splitting data into groups, and interactively applying custom curve fits.
 
