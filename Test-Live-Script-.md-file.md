@@ -1,4 +1,3 @@
-[Link Text](C:\Users\agarcian\OneDrive - MathWorks\Documents\CSE Info\Tips and Tricks\livescript2markdown\Test-Live-Script.wiki\Fuel_Economy_Analysis.mlx "Live Script")
 # Fuel Economy Analysis 
 
 This is an example of data analysis on historical fuel economy data. We have data from various cars built from year 2000 up to 2012. In this report, we will automate importing data from spreadsheets, creating customized plots, splitting data into groups, and interactively applying custom curve fits.
