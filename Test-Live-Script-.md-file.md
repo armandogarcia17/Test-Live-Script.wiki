@@ -4,7 +4,7 @@ This is an example of data analysis on historical fuel economy data. We have dat
 
 We can share our results using an interactive Fuel Economy App or by exporting this Live Script as documentation of our analysis.
 
-![image_0.png](Fuel_Economy_images/image_0.png)
+![image_0_png.jpg](Fuel_Economy_images/image_0_png.jpg)
 
   
 # Import Data into Table
@@ -58,4 +58,3 @@ model = createFit(city.RatedHP,city.MPG)
 ```matlab:Code
 model(370)
 ```
-
